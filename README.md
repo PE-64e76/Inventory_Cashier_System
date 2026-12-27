@@ -1,6 +1,6 @@
 # Inventory & Cashier API
 
-[![Tests](https://github.com/PE-64e76/Invetory_Cashier_System/actions/workflows/tests.yml/badge.svg)](https://github.com/PE-64e76/Invetory_Cashier_System/actions/workflows/tests.yml)
+[![Tests](https://github.com/PE-64e76/Inventory_Cashier_System/actions/workflows/tests.yml/badge.svg)](https://github.com/PE-64e76/Inventory_Cashier_System/actions/workflows/tests.yml)
 
 Backend for a small shop: products, stock, point of sale and daily reports.
 
@@ -36,8 +36,8 @@ test/           integration tests against a real MongoDB
 You need Node.js 22+, Redis and MongoDB running as a replica set (see [MongoDB setup](#mongodb-setup)).
 
 ```bash
-git clone https://github.com/PE-64e76/Invetory_Cashier_System.git
-cd Invetory_Cashier_System
+git clone https://github.com/PE-64e76/Inventory_Cashier_System.git
+cd Inventory_Cashier_System
 npm install
 cp .env.example .env.development   # then fill it in
 npm run build
